@@ -1,0 +1,29 @@
+[2026-12-25 15:49:00] INFO  地质样品运输监控终端 1.0.0
+[2026-12-25 15:49:00] INFO  角色=device HAL=sim GPS=sim 网络=server
+[2026-12-25 15:49:00] INFO  SIM HAL initialized: temp=4.50C door=closed
+[2026-12-25 15:49:00] INFO  HAL backend: sim
+[2026-12-25 15:49:00] INFO  GPS route loaded: 62 points from data/route_museum_to_cugb.txt
+[2026-12-25 15:49:00] INFO  GPS backend: simulation
+[2026-12-25 15:49:00] INFO  NET listening on TCP port 56551
+[2026-12-25 15:49:00] INFO  程序已启动。主线程等待命令；输入 help 查看命令，quit 退出。
+[2026-12-25 15:49:00] INFO  命令帮助：
+[2026-12-25 15:49:00] INFO    help | ?                  显示本帮助
+[2026-12-25 15:49:00] INFO    info | status             显示当前传感器、执行器和网络状态
+[2026-12-25 15:49:00] INFO    uppath [FILE]             上传历史轨迹文件（默认 data/route_museum_to_cugb.txt）
+[2026-12-25 15:49:00] INFO    sim temp <C>              模拟温度传感器输入（仅 sim HAL）
+[2026-12-25 15:49:00] INFO    sim door open|close       模拟箱门开关（仅 sim HAL）
+[2026-12-25 15:49:00] INFO    sim gps on|off            模拟 GPS 可用性（仅 sim GPS）
+[2026-12-25 15:49:00] INFO    sim key <0-9>             注入按键：4=上一页 6=下一页
+[2026-12-25 15:49:00] INFO    net                       显示网络连接状态
+[2026-12-25 15:49:00] INFO    （本进程为终端角色；平台控制命令请在 --role platform 的进程输入）
+[2026-12-25 15:49:00] INFO    quit | exit               退出程序
+[2026-12-25 15:49:00] INFO  键盘：4 上一页，6 下一页；10秒无按键后自动循环显示，每项3秒。
+[2026-12-25 15:49:00] INFO  GPS 定位成功: 38.042229,114.516611 卫星=12
+[2026-12-25 15:49:00] INFO  LED图形切换: 启动(绿200/灭300)
+[2026-12-25 15:49:01] INFO  NET accepted peer 127.0.0.1:56552
+[2026-12-25 15:49:01] INFO  TX 0x0200 Position seq=1 body=38 位置
+[2026-12-25 15:49:01] INFO  RX 0x8001 0x8001 PlatformAck seq=600 body=5
+[2026-12-25 15:49:01] INFO  平台通用应答: resp_seq=1 resp_id=0x0200 result=0
+[2026-12-25 15:49:01] INFO  RX 0x8811 0x8811 DoorAlarm seq=777 body=1
+[2026-12-25 15:49:01] INFO  平台控制: 箱门报警=开
+[2026-12-25 15:49:01] INFO  TX 0x0001 TerminalAck seq=2 body=5 终端通用应答

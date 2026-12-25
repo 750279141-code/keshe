@@ -1,0 +1,4 @@
+PASS test_protocol: 0x0200 encode + 0x8811 decode/ACK
+PASS test_sim_discovery: full terminal <-> platform scenario
+
+returncode=0

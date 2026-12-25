@@ -1,0 +1,1 @@
+PASS test_sim_discovery: full terminal <-> platform scenario

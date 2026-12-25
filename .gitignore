@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+build.log
+*.o
+*.exe
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local experiments
+tests/_debug_hb.py
+
+# Office render/export scratch directories
+.dsh-office-*/
+

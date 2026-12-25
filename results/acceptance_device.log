@@ -1,0 +1,402 @@
+[2026-12-25 15:49:01] INFO  地质样品运输监控终端 1.0.0
+[2026-12-25 15:49:01] INFO  角色=device HAL=sim GPS=sim 网络=client
+[2026-12-25 15:49:01] INFO  SIM HAL initialized: temp=4.50C door=closed
+[2026-12-25 15:49:01] INFO  HAL backend: sim
+[2026-12-25 15:49:01] INFO  GPS route loaded: 62 points from data/route_museum_to_cugb.txt
+[2026-12-25 15:49:01] INFO  GPS backend: simulation
+[2026-12-25 15:49:01] INFO  NET client target 127.0.0.1:56553
+[2026-12-25 15:49:01] INFO  程序已启动。主线程等待命令；输入 help 查看命令，quit 退出。
+[2026-12-25 15:49:01] INFO  命令帮助：
+[2026-12-25 15:49:01] INFO    help | ?                  显示本帮助
+[2026-12-25 15:49:01] INFO    info | status             显示当前传感器、执行器和网络状态
+[2026-12-25 15:49:01] INFO    uppath [FILE]             上传历史轨迹文件（默认 data/route_museum_to_cugb.txt）
+[2026-12-25 15:49:01] INFO    sim temp <C>              模拟温度传感器输入（仅 sim HAL）
+[2026-12-25 15:49:01] INFO    sim door open|close       模拟箱门开关（仅 sim HAL）
+[2026-12-25 15:49:01] INFO    sim gps on|off            模拟 GPS 可用性（仅 sim GPS）
+[2026-12-25 15:49:01] INFO    sim key <0-9>             注入按键：4=上一页 6=下一页
+[2026-12-25 15:49:01] INFO    net                       显示网络连接状态
+[2026-12-25 15:49:01] INFO    （本进程为终端角色；平台控制命令请在 --role platform 的进程输入）
+[2026-12-25 15:49:01] INFO    quit | exit               退出程序
+[2026-12-25 15:49:01] INFO  键盘：4 上一页，6 下一页；10秒无按键后自动循环显示，每项3秒。
+[2026-12-25 15:49:01] INFO  GPS 定位成功: 38.042229,114.516611 卫星=12
+[2026-12-25 15:49:01] INFO  LED图形切换: 启动(绿200/灭300)
+[2026-12-25 15:49:01] INFO  NET connected to 127.0.0.1:56553
+[2026-12-25 15:49:01] INFO  TX 0x0200 Position seq=1 body=38 位置
+[2026-12-25 15:49:01] INFO  RX 0x8001 0x8001 PlatformAck seq=1 body=5
+[2026-12-25 15:49:01] INFO  平台通用应答: resp_seq=1 resp_id=0x0200 result=0
+[2026-12-25 15:49:01] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:01] INFO  TX 0x0200 Position seq=2 body=38 位置
+[2026-12-25 15:49:01] INFO  RX 0x8001 0x8001 PlatformAck seq=2 body=5
+[2026-12-25 15:49:01] INFO  平台通用应答: resp_seq=2 resp_id=0x0200 result=0
+[2026-12-25 15:49:02] INFO  TX 0x0200 Position seq=3 body=38 位置
+[2026-12-25 15:49:02] INFO  TX 0x0002 Heartbeat seq=4 body=0 心跳
+[2026-12-25 15:49:02] INFO  RX 0x8001 0x8001 PlatformAck seq=3 body=5
+[2026-12-25 15:49:02] INFO  平台通用应答: resp_seq=3 resp_id=0x0200 result=0
+[2026-12-25 15:49:02] INFO  RX 0x8001 0x8001 PlatformAck seq=4 body=5
+[2026-12-25 15:49:02] INFO  平台通用应答: resp_seq=4 resp_id=0x0002 result=0
+[2026-12-25 15:49:02] INFO  RX 0x8819 0x8819 TempThreshold seq=5 body=4
+[2026-12-25 15:49:02] INFO  平台设置温度阈值: 上限=15.00 下限=-5.00 结果=成功
+[2026-12-25 15:49:02] INFO  TX 0x0019 TempThresholdAck seq=5 body=9 阈值应答
+[2026-12-25 15:49:02] INFO  模拟温度输入: 20.00 C
+[2026-12-25 15:49:02] INFO  HAL fan -> ON
+[2026-12-25 15:49:02] INFO  HAL buzzer -> ON
+[2026-12-25 15:49:02] WARN  温度越界报警: 20.00C，范围[-5.00, 15.00]C
+[2026-12-25 15:49:02] INFO  LED图形切换: 报警(红红绿绿蓝蓝蓝)
+[2026-12-25 15:49:02] INFO  温度: 20.00 C | 上限 15.00 C | 下限 -5.00 C | 越界=是
+[2026-12-25 15:49:02] INFO  箱门=关 已开=0s 平台请求=否 门报警=否
+[2026-12-25 15:49:02] INFO  风扇=开 (自动=是 手动=否) 蜂鸣器=响 作业状态=正常
+[2026-12-25 15:49:02] INFO  GPS: 可用=是 定位=是 lat=38.042573 lon=114.526906 高度=71m 速度=72.1km/h 卫星=13
+[2026-12-25 15:49:02] INFO  GPS时间=2026-12-12 05:13:56 UTC
+[2026-12-25 15:49:02] INFO  网络=在线 角色=终端 对端=127.0.0.1:56553
+[2026-12-25 15:49:02] INFO  里程=1.0km 报警标志=0x00008000 状态位=0x00800002 平台号码=18000000000
+[2026-12-25 15:49:02] INFO  模拟温度输入: 5.00 C
+[2026-12-25 15:49:02] INFO  HAL fan -> OFF
+[2026-12-25 15:49:02] INFO  HAL buzzer -> OFF
+[2026-12-25 15:49:02] INFO  温度恢复正常，温度报警解除
+[2026-12-25 15:49:02] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:02] INFO  温度: 5.00 C | 上限 15.00 C | 下限 -5.00 C | 越界=否
+[2026-12-25 15:49:02] INFO  箱门=关 已开=0s 平台请求=否 门报警=否
+[2026-12-25 15:49:02] INFO  风扇=关 (自动=否 手动=否) 蜂鸣器=静 作业状态=正常
+[2026-12-25 15:49:02] INFO  GPS: 可用=是 定位=是 lat=38.050265 lon=114.526616 高度=72m 速度=77.7km/h 卫星=13
+[2026-12-25 15:49:02] INFO  GPS时间=2026-12-12 05:14:11 UTC
+[2026-12-25 15:49:02] INFO  网络=在线 角色=终端 对端=127.0.0.1:56553
+[2026-12-25 15:49:02] INFO  里程=1.8km 报警标志=0x00000000 状态位=0x00000002 平台号码=18000000000
+[2026-12-25 15:49:02] INFO  模拟温度输入: -10.00 C
+[2026-12-25 15:49:02] INFO  TX 0x0200 Position seq=6 body=38 位置
+[2026-12-25 15:49:02] INFO  RX 0x8001 0x8001 PlatformAck seq=6 body=5
+[2026-12-25 15:49:02] INFO  平台通用应答: resp_seq=6 resp_id=0x0200 result=0
+[2026-12-25 15:49:03] INFO  HAL buzzer -> ON
+[2026-12-25 15:49:03] WARN  温度越界报警: -10.00C，范围[-5.00, 15.00]C
+[2026-12-25 15:49:03] INFO  LED图形切换: 报警(红红绿绿蓝蓝蓝)
+[2026-12-25 15:49:03] INFO  温度: -10.00 C | 上限 15.00 C | 下限 -5.00 C | 越界=是
+[2026-12-25 15:49:03] INFO  箱门=关 已开=0s 平台请求=否 门报警=否
+[2026-12-25 15:49:03] INFO  风扇=关 (自动=否 手动=否) 蜂鸣器=响 作业状态=正常
+[2026-12-25 15:49:03] INFO  GPS: 可用=是 定位=是 lat=38.057561 lon=114.526466 高度=72m 速度=79.2km/h 卫星=13
+[2026-12-25 15:49:03] INFO  GPS时间=2026-12-12 05:14:26 UTC
+[2026-12-25 15:49:03] INFO  网络=在线 角色=终端 对端=127.0.0.1:56553
+[2026-12-25 15:49:03] INFO  里程=2.6km 报警标志=0x00008000 状态位=0x00000002 平台号码=18000000000
+[2026-12-25 15:49:03] INFO  模拟温度输入: 5.00 C
+[2026-12-25 15:49:03] INFO  模拟箱门: 开
+[2026-12-25 15:49:03] INFO  HAL buzzer -> OFF
+[2026-12-25 15:49:03] INFO  温度恢复正常，温度报警解除
+[2026-12-25 15:49:03] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:03] INFO  TX 0x0200 Position seq=7 body=38 位置
+[2026-12-25 15:49:03] INFO  TX 0x0002 Heartbeat seq=8 body=0 心跳
+[2026-12-25 15:49:03] INFO  RX 0x8001 0x8001 PlatformAck seq=7 body=5
+[2026-12-25 15:49:03] INFO  平台通用应答: resp_seq=7 resp_id=0x0200 result=0
+[2026-12-25 15:49:03] INFO  RX 0x8001 0x8001 PlatformAck seq=8 body=5
+[2026-12-25 15:49:03] INFO  平台通用应答: resp_seq=8 resp_id=0x0002 result=0
+[2026-12-25 15:49:03] INFO  TX 0x0200 Position seq=9 body=38 位置
+[2026-12-25 15:49:03] INFO  RX 0x8001 0x8001 PlatformAck seq=9 body=5
+[2026-12-25 15:49:03] INFO  平台通用应答: resp_seq=9 resp_id=0x0200 result=0
+[2026-12-25 15:49:04] INFO  TX 0x0200 Position seq=10 body=38 位置
+[2026-12-25 15:49:04] INFO  TX 0x0002 Heartbeat seq=11 body=0 心跳
+[2026-12-25 15:49:04] INFO  RX 0x8001 0x8001 PlatformAck seq=10 body=5
+[2026-12-25 15:49:04] INFO  平台通用应答: resp_seq=10 resp_id=0x0200 result=0
+[2026-12-25 15:49:04] INFO  RX 0x8001 0x8001 PlatformAck seq=11 body=5
+[2026-12-25 15:49:04] INFO  平台通用应答: resp_seq=11 resp_id=0x0002 result=0
+[2026-12-25 15:49:04] INFO  TX 0x0200 Position seq=12 body=38 位置
+[2026-12-25 15:49:04] INFO  RX 0x8001 0x8001 PlatformAck seq=12 body=5
+[2026-12-25 15:49:04] INFO  平台通用应答: resp_seq=12 resp_id=0x0200 result=0
+[2026-12-25 15:49:05] INFO  TX 0x0200 Position seq=13 body=38 位置
+[2026-12-25 15:49:05] INFO  TX 0x0002 Heartbeat seq=14 body=0 心跳
+[2026-12-25 15:49:05] INFO  RX 0x8811 0x8811 DoorAlarm seq=13 body=1
+[2026-12-25 15:49:05] INFO  平台控制: 箱门报警=开
+[2026-12-25 15:49:05] INFO  LED图形切换: 报警(红红绿绿蓝蓝蓝)
+[2026-12-25 15:49:05] INFO  HAL buzzer -> ON
+[2026-12-25 15:49:05] INFO  TX 0x0001 TerminalAck seq=15 body=5 终端通用应答
+[2026-12-25 15:49:05] WARN  箱门报警: 平台请求且箱门开启
+[2026-12-25 15:49:05] INFO  模拟箱门: 关
+[2026-12-25 15:49:05] INFO  RX 0x8001 0x8001 PlatformAck seq=14 body=5
+[2026-12-25 15:49:05] INFO  平台通用应答: resp_seq=13 resp_id=0x0200 result=0
+[2026-12-25 15:49:05] INFO  RX 0x8001 0x8001 PlatformAck seq=15 body=5
+[2026-12-25 15:49:05] INFO  平台通用应答: resp_seq=14 resp_id=0x0002 result=0
+[2026-12-25 15:49:05] INFO  HAL buzzer -> OFF
+[2026-12-25 15:49:05] INFO  箱门报警解除
+[2026-12-25 15:49:05] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:05] INFO  TX 0x0200 Position seq=16 body=38 位置
+[2026-12-25 15:49:05] INFO  RX 0x8811 0x8811 DoorAlarm seq=16 body=1
+[2026-12-25 15:49:05] INFO  平台控制: 箱门报警=解除
+[2026-12-25 15:49:05] INFO  TX 0x0001 TerminalAck seq=17 body=5 终端通用应答
+[2026-12-25 15:49:05] INFO  RX 0x8001 0x8001 PlatformAck seq=17 body=5
+[2026-12-25 15:49:05] INFO  平台通用应答: resp_seq=16 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8812 0x8812 FanControl seq=18 body=1
+[2026-12-25 15:49:06] INFO  平台控制: 风扇=开（高温自动联动仍然有效）
+[2026-12-25 15:49:06] INFO  TX 0x0001 TerminalAck seq=18 body=5 终端通用应答
+[2026-12-25 15:49:06] INFO  HAL fan -> ON
+[2026-12-25 15:49:06] INFO  RX 0x8812 0x8812 FanControl seq=19 body=1
+[2026-12-25 15:49:06] INFO  平台控制: 风扇=关（高温自动联动仍然有效）
+[2026-12-25 15:49:06] INFO  TX 0x0001 TerminalAck seq=19 body=5 终端通用应答
+[2026-12-25 15:49:06] INFO  RX 0x8813 0x8813 Phone seq=20 body=12
+[2026-12-25 15:49:06] INFO  平台下发电话号码: 13800138000
+[2026-12-25 15:49:06] INFO  TX 0x0001 TerminalAck seq=20 body=5 终端通用应答
+[2026-12-25 15:49:06] INFO  RX 0x8818 0x8818 Fatigue/FieldTimeout seq=21 body=1
+[2026-12-25 15:49:06] INFO  平台控制: 作业状态=疲劳驾驶
+[2026-12-25 15:49:06] INFO  TX 0x0001 TerminalAck seq=21 body=5 终端通用应答
+[2026-12-25 15:49:06] INFO  LED图形切换: 报警(红红绿绿蓝蓝蓝)
+[2026-12-25 15:49:06] INFO  RX 0x8818 0x8818 Fatigue/FieldTimeout seq=22 body=1
+[2026-12-25 15:49:06] INFO  平台控制: 作业状态=解除
+[2026-12-25 15:49:06] INFO  TX 0x0001 TerminalAck seq=22 body=5 终端通用应答
+[2026-12-25 15:49:06] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:06] INFO  HAL fan -> OFF
+[2026-12-25 15:49:06] INFO  开始上传历史轨迹: data/route_museum_to_cugb.txt
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=23 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=23 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=24 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=24 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=25 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=25 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=26 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=26 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  TX 0x0200 Position seq=27 body=38 位置
+[2026-12-25 15:49:06] INFO  TX 0x0002 Heartbeat seq=28 body=0 心跳
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=27 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=27 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=28 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=28 resp_id=0x0002 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=29 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=29 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=30 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=30 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=31 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=31 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=32 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=32 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=33 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=33 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=34 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=34 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=35 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=35 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=36 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=36 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=37 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=37 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=38 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=38 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  TX 0x0200 Position seq=40 body=38 位置
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=39 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=39 resp_id=0x0200 result=0
+[2026-12-25 15:49:06] INFO  RX 0x8001 0x8001 PlatformAck seq=40 body=5
+[2026-12-25 15:49:06] INFO  平台通用应答: resp_seq=40 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=41 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=41 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=42 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=42 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=43 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=43 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=44 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=44 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=45 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=45 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=46 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=46 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=47 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=47 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=48 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=48 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=49 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=49 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=50 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=50 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  TX 0x0200 Position seq=52 body=38 位置
+[2026-12-25 15:49:07] INFO  TX 0x0002 Heartbeat seq=53 body=0 心跳
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=51 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=51 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=52 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=52 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=53 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=53 resp_id=0x0002 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=54 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=54 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=55 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=55 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=56 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=56 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=57 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=57 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=58 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=58 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=59 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=59 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=60 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=60 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=61 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=61 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=62 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=62 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=63 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=63 resp_id=0x0200 result=0
+[2026-12-25 15:49:07] INFO  TX 0x0200 Position seq=65 body=38 位置
+[2026-12-25 15:49:07] INFO  RX 0x8001 0x8001 PlatformAck seq=64 body=5
+[2026-12-25 15:49:07] INFO  平台通用应答: resp_seq=64 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=65 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=65 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=66 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=66 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=67 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=67 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=68 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=68 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=69 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=69 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=70 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=70 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=71 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=71 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=72 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=72 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=73 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=73 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=74 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=74 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=75 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=75 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  TX 0x0200 Position seq=76 body=38 位置
+[2026-12-25 15:49:08] INFO  TX 0x0002 Heartbeat seq=77 body=0 心跳
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=76 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=76 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=77 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=77 resp_id=0x0002 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=78 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=78 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=79 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=79 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=80 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=80 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=81 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=81 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=82 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=82 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=83 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=83 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=84 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=84 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=85 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=85 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=86 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=86 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=87 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=87 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=88 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=88 resp_id=0x0200 result=0
+[2026-12-25 15:49:08] INFO  TX 0x0200 Position seq=89 body=38 位置
+[2026-12-25 15:49:08] INFO  RX 0x8001 0x8001 PlatformAck seq=89 body=5
+[2026-12-25 15:49:08] INFO  平台通用应答: resp_seq=89 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=90 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=90 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=91 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=91 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=92 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=92 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=93 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=93 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  历史轨迹上传结束: 成功=62 解析=62
+[2026-12-25 15:49:09] INFO  注入按键: 6
+[2026-12-25 15:49:09] INFO  显示页 4/10 类型=蜂鸣器(1响/0静) 数码管=[       0]
+[2026-12-25 15:49:09] INFO  TX 0x0200 Position seq=94 body=38 位置
+[2026-12-25 15:49:09] INFO  TX 0x0002 Heartbeat seq=95 body=0 心跳
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=94 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=94 resp_id=0x0200 result=0
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=95 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=95 resp_id=0x0002 result=0
+[2026-12-25 15:49:09] INFO  TX 0x0200 Position seq=96 body=38 位置
+[2026-12-25 15:49:09] INFO  RX 0x8001 0x8001 PlatformAck seq=96 body=5
+[2026-12-25 15:49:09] INFO  平台通用应答: resp_seq=96 resp_id=0x0200 result=0
+[2026-12-25 15:49:10] INFO  TX 0x0200 Position seq=97 body=38 位置
+[2026-12-25 15:49:10] INFO  TX 0x0002 Heartbeat seq=98 body=0 心跳
+[2026-12-25 15:49:10] INFO  RX 0x8001 0x8001 PlatformAck seq=97 body=5
+[2026-12-25 15:49:10] INFO  平台通用应答: resp_seq=97 resp_id=0x0200 result=0
+[2026-12-25 15:49:10] INFO  RX 0x8001 0x8001 PlatformAck seq=98 body=5
+[2026-12-25 15:49:10] INFO  平台通用应答: resp_seq=98 resp_id=0x0002 result=0
+[2026-12-25 15:49:10] INFO  TX 0x0200 Position seq=99 body=38 位置
+[2026-12-25 15:49:10] INFO  RX 0x8001 0x8001 PlatformAck seq=99 body=5
+[2026-12-25 15:49:10] INFO  平台通用应答: resp_seq=99 resp_id=0x0200 result=0
+[2026-12-25 15:49:11] INFO  TX 0x0200 Position seq=100 body=38 位置
+[2026-12-25 15:49:11] INFO  TX 0x0002 Heartbeat seq=101 body=0 心跳
+[2026-12-25 15:49:11] INFO  RX 0x8001 0x8001 PlatformAck seq=100 body=5
+[2026-12-25 15:49:11] INFO  平台通用应答: resp_seq=100 resp_id=0x0200 result=0
+[2026-12-25 15:49:11] INFO  RX 0x8001 0x8001 PlatformAck seq=101 body=5
+[2026-12-25 15:49:11] INFO  平台通用应答: resp_seq=101 resp_id=0x0002 result=0
+[2026-12-25 15:49:11] INFO  TX 0x0200 Position seq=102 body=38 位置
+[2026-12-25 15:49:12] INFO  RX 0x8001 0x8001 PlatformAck seq=102 body=5
+[2026-12-25 15:49:12] INFO  平台通用应答: resp_seq=102 resp_id=0x0200 result=0
+[2026-12-25 15:49:12] INFO  TX 0x0200 Position seq=103 body=38 位置
+[2026-12-25 15:49:12] INFO  TX 0x0002 Heartbeat seq=104 body=0 心跳
+[2026-12-25 15:49:12] INFO  RX 0x8001 0x8001 PlatformAck seq=103 body=5
+[2026-12-25 15:49:12] INFO  平台通用应答: resp_seq=103 resp_id=0x0200 result=0
+[2026-12-25 15:49:12] INFO  RX 0x8001 0x8001 PlatformAck seq=104 body=5
+[2026-12-25 15:49:12] INFO  平台通用应答: resp_seq=104 resp_id=0x0002 result=0
+[2026-12-25 15:49:12] INFO  TX 0x0200 Position seq=105 body=38 位置
+[2026-12-25 15:49:13] INFO  RX 0x8001 0x8001 PlatformAck seq=105 body=5
+[2026-12-25 15:49:13] INFO  平台通用应答: resp_seq=105 resp_id=0x0200 result=0
+[2026-12-25 15:49:13] INFO  TX 0x0200 Position seq=106 body=38 位置
+[2026-12-25 15:49:13] INFO  TX 0x0002 Heartbeat seq=107 body=0 心跳
+[2026-12-25 15:49:13] INFO  RX 0x8001 0x8001 PlatformAck seq=106 body=5
+[2026-12-25 15:49:13] INFO  平台通用应答: resp_seq=106 resp_id=0x0200 result=0
+[2026-12-25 15:49:13] INFO  RX 0x8001 0x8001 PlatformAck seq=107 body=5
+[2026-12-25 15:49:13] INFO  平台通用应答: resp_seq=107 resp_id=0x0002 result=0
+[2026-12-25 15:49:13] INFO  TX 0x0200 Position seq=108 body=38 位置
+[2026-12-25 15:49:13] INFO  RX 0x8001 0x8001 PlatformAck seq=108 body=5
+[2026-12-25 15:49:13] INFO  平台通用应答: resp_seq=108 resp_id=0x0200 result=0
+[2026-12-25 15:49:14] INFO  TX 0x0200 Position seq=109 body=38 位置
+[2026-12-25 15:49:14] INFO  TX 0x0002 Heartbeat seq=110 body=0 心跳
+[2026-12-25 15:49:14] INFO  RX 0x8001 0x8001 PlatformAck seq=109 body=5
+[2026-12-25 15:49:14] INFO  平台通用应答: resp_seq=109 resp_id=0x0200 result=0
+[2026-12-25 15:49:14] INFO  RX 0x8001 0x8001 PlatformAck seq=110 body=5
+[2026-12-25 15:49:14] INFO  平台通用应答: resp_seq=110 resp_id=0x0002 result=0
+[2026-12-25 15:49:14] INFO  TX 0x0200 Position seq=111 body=38 位置
+[2026-12-25 15:49:14] INFO  RX 0x8001 0x8001 PlatformAck seq=111 body=5
+[2026-12-25 15:49:14] INFO  平台通用应答: resp_seq=111 resp_id=0x0200 result=0
+[2026-12-25 15:49:15] INFO  TX 0x0200 Position seq=112 body=38 位置
+[2026-12-25 15:49:15] INFO  TX 0x0002 Heartbeat seq=113 body=0 心跳
+[2026-12-25 15:49:15] INFO  RX 0x8001 0x8001 PlatformAck seq=112 body=5
+[2026-12-25 15:49:15] INFO  平台通用应答: resp_seq=112 resp_id=0x0200 result=0
+[2026-12-25 15:49:15] INFO  RX 0x8001 0x8001 PlatformAck seq=113 body=5
+[2026-12-25 15:49:15] INFO  平台通用应答: resp_seq=113 resp_id=0x0002 result=0
+[2026-12-25 15:49:15] INFO  TX 0x0200 Position seq=114 body=38 位置
+[2026-12-25 15:49:16] INFO  RX 0x8001 0x8001 PlatformAck seq=114 body=5
+[2026-12-25 15:49:16] INFO  平台通用应答: resp_seq=114 resp_id=0x0200 result=0
+[2026-12-25 15:49:16] INFO  TX 0x0200 Position seq=115 body=38 位置
+[2026-12-25 15:49:16] INFO  TX 0x0002 Heartbeat seq=116 body=0 心跳
+[2026-12-25 15:49:16] INFO  RX 0x8001 0x8001 PlatformAck seq=115 body=5
+[2026-12-25 15:49:16] INFO  平台通用应答: resp_seq=115 resp_id=0x0200 result=0
+[2026-12-25 15:49:16] INFO  RX 0x8001 0x8001 PlatformAck seq=116 body=5
+[2026-12-25 15:49:16] INFO  平台通用应答: resp_seq=116 resp_id=0x0002 result=0
+[2026-12-25 15:49:16] INFO  TX 0x0200 Position seq=117 body=38 位置
+[2026-12-25 15:49:17] INFO  RX 0x8001 0x8001 PlatformAck seq=117 body=5
+[2026-12-25 15:49:17] INFO  平台通用应答: resp_seq=117 resp_id=0x0200 result=0
+[2026-12-25 15:49:17] INFO  TX 0x0200 Position seq=118 body=38 位置
+[2026-12-25 15:49:17] INFO  TX 0x0002 Heartbeat seq=119 body=0 心跳
+[2026-12-25 15:49:17] INFO  RX 0x8001 0x8001 PlatformAck seq=118 body=5
+[2026-12-25 15:49:17] INFO  平台通用应答: resp_seq=119 resp_id=0x0002 result=0
+[2026-12-25 15:49:17] INFO  TX 0x0200 Position seq=120 body=38 位置
+[2026-12-25 15:49:18] INFO  RX 0x8001 0x8001 PlatformAck seq=119 body=5
+[2026-12-25 15:49:18] INFO  平台通用应答: resp_seq=120 resp_id=0x0200 result=0
+[2026-12-25 15:49:18] INFO  TX 0x0200 Position seq=121 body=38 位置
+[2026-12-25 15:49:18] INFO  TX 0x0002 Heartbeat seq=122 body=0 心跳
+[2026-12-25 15:49:18] INFO  RX 0x8001 0x8001 PlatformAck seq=120 body=5
+[2026-12-25 15:49:18] INFO  平台通用应答: resp_seq=121 resp_id=0x0200 result=0
+[2026-12-25 15:49:18] INFO  RX 0x8001 0x8001 PlatformAck seq=121 body=5
+[2026-12-25 15:49:18] INFO  平台通用应答: resp_seq=122 resp_id=0x0002 result=0
+[2026-12-25 15:49:18] INFO  TX 0x0200 Position seq=123 body=38 位置
+[2026-12-25 15:49:19] INFO  RX 0x8001 0x8001 PlatformAck seq=122 body=5
+[2026-12-25 15:49:19] INFO  平台通用应答: resp_seq=123 resp_id=0x0200 result=0
+[2026-12-25 15:49:19] INFO  10秒无按键，数码管进入默认循环（每项3秒，不打印控制台）
+[2026-12-25 15:49:19] INFO  GPS simulated availability -> off
+[2026-12-25 15:49:19] INFO  模拟GPS可用性: 关
+[2026-12-25 15:49:19] INFO  GPS 模块不可用
+[2026-12-25 15:49:19] WARN  GPS 未定位/失锁
+[2026-12-25 15:49:19] INFO  LED图形切换: 故障(无网/无GPS)
+[2026-12-25 15:49:19] INFO  温度: 5.00 C | 上限 15.00 C | 下限 -5.00 C | 越界=否
+[2026-12-25 15:49:19] INFO  箱门=关 已开=0s 平台请求=否 门报警=否
+[2026-12-25 15:49:19] INFO  风扇=关 (自动=否 手动=否) 蜂鸣器=静 作业状态=正常
+[2026-12-25 15:49:19] INFO  GPS: 可用=否 定位=否 卫星=0
+[2026-12-25 15:49:19] INFO  GPS时间=2026-12-12 05:18:41 UTC
+[2026-12-25 15:49:19] INFO  网络=在线 角色=终端 对端=127.0.0.1:56553
+[2026-12-25 15:49:19] INFO  里程=9.5km 报警标志=0x00000010 状态位=0x00000000 平台号码=13800138000
+[2026-12-25 15:49:19] INFO  GPS simulated availability -> on
+[2026-12-25 15:49:19] INFO  模拟GPS可用性: 开
+[2026-12-25 15:49:19] INFO  GPS 模块恢复可用
+[2026-12-25 15:49:19] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:19] INFO  GPS 定位成功: 38.072147,114.573592 卫星=13

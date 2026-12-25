@@ -1,0 +1,529 @@
+[2026-12-25 15:49:01] INFO  地质样品运输监控终端 1.0.0
+[2026-12-25 15:49:01] INFO  角色=platform HAL=sim GPS=sim 网络=server
+[2026-12-25 15:49:01] INFO  SIM HAL initialized: temp=4.50C door=closed
+[2026-12-25 15:49:01] INFO  HAL backend: sim
+[2026-12-25 15:49:01] INFO  GPS route loaded: 62 points from data/route_museum_to_cugb.txt
+[2026-12-25 15:49:01] INFO  GPS backend: simulation
+[2026-12-25 15:49:01] INFO  NET listening on TCP port 56553
+[2026-12-25 15:49:01] INFO  程序已启动。主线程等待命令；输入 help 查看命令，quit 退出。
+[2026-12-25 15:49:01] INFO  命令帮助：
+[2026-12-25 15:49:01] INFO    help | ?                  显示本帮助
+[2026-12-25 15:49:01] INFO    info | status             显示当前传感器、执行器和网络状态
+[2026-12-25 15:49:01] INFO    uppath [FILE]             上传历史轨迹文件（默认 data/route_museum_to_cugb.txt）
+[2026-12-25 15:49:01] INFO    sim temp <C>              模拟温度传感器输入（仅 sim HAL）
+[2026-12-25 15:49:01] INFO    sim door open|close       模拟箱门开关（仅 sim HAL）
+[2026-12-25 15:49:01] INFO    sim gps on|off            模拟 GPS 可用性（仅 sim GPS）
+[2026-12-25 15:49:01] INFO    sim key <0-9>             注入按键：4=上一页 6=下一页
+[2026-12-25 15:49:01] INFO    net                       显示网络连接状态
+[2026-12-25 15:49:01] INFO    alarm on|off              下发 0x8811 开门报警/解除
+[2026-12-25 15:49:01] INFO    fan on|off                下发 0x8812 风扇开/关
+[2026-12-25 15:49:01] INFO    phone <号码>              下发 0x8813 电话号码
+[2026-12-25 15:49:01] INFO    fatigue <0|1|2>           下发 0x8818 解除/疲劳/野外超时
+[2026-12-25 15:49:01] INFO    threshold <max> <min>     下发 0x8819 温度阈值（摄氏度）
+[2026-12-25 15:49:01] INFO    quit | exit               退出程序
+[2026-12-25 15:49:01] INFO  键盘：4 上一页，6 下一页；10秒无按键后自动循环显示，每项3秒。
+[2026-12-25 15:49:01] INFO  GPS 定位成功: 38.042229,114.516611 卫星=12
+[2026-12-25 15:49:01] INFO  LED图形切换: 启动(绿200/灭300)
+[2026-12-25 15:49:01] INFO  NET accepted peer 127.0.0.1:56554
+[2026-12-25 15:49:01] INFO  RX 0x0200 0x0200 Position seq=1 body=38
+[2026-12-25 15:49:01] INFO  位置 seq=1 alarm=0x00000000 status=0x00000002 lat=38.042229 lon=114.516611 alt=72m speed=36.1km/h dir=357 time=2026-12-12 05:12:26 UTC
+[2026-12-25 15:49:01] INFO    温度附加项: 4.50 C
+[2026-12-25 15:49:01] INFO    里程附加项: 0.1 km
+[2026-12-25 15:49:01] INFO  TX 0x8001 PlatformAck seq=1 body=5 平台通用应答
+[2026-12-25 15:49:01] INFO  LED图形切换: 正常(绿200/灭1000)
+[2026-12-25 15:49:01] INFO  RX 0x0200 0x0200 Position seq=2 body=38
+[2026-12-25 15:49:01] INFO  位置 seq=2 alarm=0x00000000 status=0x00000002 lat=38.042331 lon=114.520388 alt=72m speed=39.0km/h dir=87 time=2026-12-12 05:12:56 UTC
+[2026-12-25 15:49:01] INFO    温度附加项: 4.50 C
+[2026-12-25 15:49:01] INFO    里程附加项: 0.4 km
+[2026-12-25 15:49:01] INFO  TX 0x8001 PlatformAck seq=2 body=5 平台通用应答
+[2026-12-25 15:49:02] INFO  RX 0x0200 0x0200 Position seq=3 body=38
+[2026-12-25 15:49:02] INFO  位置 seq=3 alarm=0x00000000 status=0x00000002 lat=38.042465 lon=114.524213 alt=71m speed=43.3km/h dir=86 time=2026-12-12 05:13:26 UTC
+[2026-12-25 15:49:02] INFO    温度附加项: 4.50 C
+[2026-12-25 15:49:02] INFO    里程附加项: 0.7 km
+[2026-12-25 15:49:02] INFO  TX 0x8001 PlatformAck seq=3 body=5 平台通用应答
+[2026-12-25 15:49:02] INFO  RX 0x0002 0x0002 Heartbeat seq=4 body=0
+[2026-12-25 15:49:02] INFO  收到终端心跳 seq=4
+[2026-12-25 15:49:02] INFO  TX 0x8001 PlatformAck seq=4 body=5 平台通用应答
+[2026-12-25 15:49:02] INFO  TX 0x8819 TempThreshold seq=5 body=4 平台温度阈值
+[2026-12-25 15:49:02] INFO  RX 0x0019 0x0019 TempThresholdAck seq=5 body=9
+[2026-12-25 15:49:02] INFO  温度阈值应答: resp_seq=5 result=0 上限=15.00 下限=-5.00
+[2026-12-25 15:49:02] INFO  RX 0x0200 0x0200 Position seq=6 body=38
+[2026-12-25 15:49:02] INFO  位置 seq=6 alarm=0x00000000 status=0x00000002 lat=38.050265 lon=114.526616 alt=72m speed=77.7km/h dir=358 time=2026-12-12 05:14:11 UTC
+[2026-12-25 15:49:02] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:02] INFO    里程附加项: 1.8 km
+[2026-12-25 15:49:02] INFO  TX 0x8001 PlatformAck seq=6 body=5 平台通用应答
+[2026-12-25 15:49:03] INFO  RX 0x0200 0x0200 Position seq=7 body=38
+[2026-12-25 15:49:03] INFO  位置 seq=7 alarm=0x00000000 status=0x00400002 lat=38.061638 lon=114.526251 alt=76m speed=79.3km/h dir=357 time=2026-12-12 05:14:41 UTC
+[2026-12-25 15:49:03] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:03] INFO    里程附加项: 3.1 km
+[2026-12-25 15:49:03] INFO  TX 0x8001 PlatformAck seq=7 body=5 平台通用应答
+[2026-12-25 15:49:03] INFO  RX 0x0002 0x0002 Heartbeat seq=8 body=0
+[2026-12-25 15:49:03] INFO  收到终端心跳 seq=8
+[2026-12-25 15:49:03] INFO  TX 0x8001 PlatformAck seq=8 body=5 平台通用应答
+[2026-12-25 15:49:03] INFO  RX 0x0200 0x0200 Position seq=9 body=38
+[2026-12-25 15:49:03] INFO  位置 seq=9 alarm=0x00000000 status=0x00400002 lat=38.069684 lon=114.525801 alt=74m speed=58.0km/h dir=358 time=2026-12-12 05:15:26 UTC
+[2026-12-25 15:49:03] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:03] INFO    里程附加项: 4.0 km
+[2026-12-25 15:49:03] INFO  TX 0x8001 PlatformAck seq=9 body=5 平台通用应答
+[2026-12-25 15:49:04] INFO  RX 0x0200 0x0200 Position seq=10 body=38
+[2026-12-25 15:49:04] INFO  位置 seq=10 alarm=0x00000000 status=0x00400002 lat=38.071208 lon=114.525280 alt=75m speed=56.6km/h dir=329 time=2026-12-12 05:15:56 UTC
+[2026-12-25 15:49:04] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:04] INFO    里程附加项: 4.2 km
+[2026-12-25 15:49:04] INFO  TX 0x8001 PlatformAck seq=10 body=5 平台通用应答
+[2026-12-25 15:49:04] INFO  RX 0x0002 0x0002 Heartbeat seq=11 body=0
+[2026-12-25 15:49:04] INFO  收到终端心跳 seq=11
+[2026-12-25 15:49:04] INFO  TX 0x8001 PlatformAck seq=11 body=5 平台通用应答
+[2026-12-25 15:49:04] INFO  RX 0x0200 0x0200 Position seq=12 body=38
+[2026-12-25 15:49:04] INFO  位置 seq=12 alarm=0x00000000 status=0x00400002 lat=38.075988 lon=114.532823 alt=72m speed=79.7km/h dir=100 time=2026-12-12 05:16:41 UTC
+[2026-12-25 15:49:04] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:04] INFO    里程附加项: 5.5 km
+[2026-12-25 15:49:04] INFO  TX 0x8001 PlatformAck seq=12 body=5 平台通用应答
+[2026-12-25 15:49:05] INFO  RX 0x0200 0x0200 Position seq=13 body=38
+[2026-12-25 15:49:05] INFO  位置 seq=13 alarm=0x00000000 status=0x00400002 lat=38.074314 lon=114.546835 alt=70m speed=80.0km/h dir=97 time=2026-12-12 05:17:11 UTC
+[2026-12-25 15:49:05] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:05] INFO    里程附加项: 6.7 km
+[2026-12-25 15:49:05] INFO  平台判定箱门长时间开启，自动下发 0x8811 开报警
+[2026-12-25 15:49:05] INFO  TX 0x8811 DoorAlarm seq=13 body=1 平台开门报警
+[2026-12-25 15:49:05] INFO  TX 0x8001 PlatformAck seq=14 body=5 平台通用应答
+[2026-12-25 15:49:05] INFO  RX 0x0002 0x0002 Heartbeat seq=14 body=0
+[2026-12-25 15:49:05] INFO  收到终端心跳 seq=14
+[2026-12-25 15:49:05] INFO  TX 0x8001 PlatformAck seq=15 body=5 平台通用应答
+[2026-12-25 15:49:05] INFO  RX 0x0001 0x0001 TerminalAck seq=15 body=5
+[2026-12-25 15:49:05] INFO  终端通用应答: resp_seq=13 resp_id=0x8811 result=0
+[2026-12-25 15:49:05] INFO  RX 0x0200 0x0200 Position seq=16 body=38
+[2026-12-25 15:49:05] INFO  位置 seq=16 alarm=0x00000000 status=0x00000002 lat=38.069078 lon=114.564473 alt=71m speed=79.7km/h dir=112 time=2026-12-12 05:17:56 UTC
+[2026-12-25 15:49:05] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:05] INFO    里程附加项: 8.4 km
+[2026-12-25 15:49:05] INFO  平台检测箱门关闭，自动下发 0x8811 解除
+[2026-12-25 15:49:05] INFO  TX 0x8811 DoorAlarm seq=16 body=1 平台开门解除
+[2026-12-25 15:49:05] INFO  TX 0x8001 PlatformAck seq=17 body=5 平台通用应答
+[2026-12-25 15:49:05] INFO  TX 0x8812 FanControl seq=18 body=1 平台风扇开
+[2026-12-25 15:49:05] INFO  RX 0x0001 0x0001 TerminalAck seq=17 body=5
+[2026-12-25 15:49:05] INFO  终端通用应答: resp_seq=16 resp_id=0x8811 result=0
+[2026-12-25 15:49:06] INFO  RX 0x0001 0x0001 TerminalAck seq=18 body=5
+[2026-12-25 15:49:06] INFO  终端通用应答: resp_seq=18 resp_id=0x8812 result=0
+[2026-12-25 15:49:06] INFO  TX 0x8812 FanControl seq=19 body=1 平台风扇关
+[2026-12-25 15:49:06] INFO  RX 0x0001 0x0001 TerminalAck seq=19 body=5
+[2026-12-25 15:49:06] INFO  终端通用应答: resp_seq=19 resp_id=0x8812 result=0
+[2026-12-25 15:49:06] INFO  TX 0x8813 Phone seq=20 body=12 平台电话号码
+[2026-12-25 15:49:06] INFO  RX 0x0001 0x0001 TerminalAck seq=20 body=5
+[2026-12-25 15:49:06] INFO  终端通用应答: resp_seq=20 resp_id=0x8813 result=0
+[2026-12-25 15:49:06] INFO  TX 0x8818 Fatigue/FieldTimeout seq=21 body=1 平台作业状态
+[2026-12-25 15:49:06] INFO  RX 0x0001 0x0001 TerminalAck seq=21 body=5
+[2026-12-25 15:49:06] INFO  终端通用应答: resp_seq=21 resp_id=0x8818 result=0
+[2026-12-25 15:49:06] INFO  TX 0x8818 Fatigue/FieldTimeout seq=22 body=1 平台作业状态
+[2026-12-25 15:49:06] INFO  RX 0x0001 0x0001 TerminalAck seq=22 body=5
+[2026-12-25 15:49:06] INFO  终端通用应答: resp_seq=22 resp_id=0x8818 result=0
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=23 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=23 alarm=0x00000000 status=0x00000002 lat=38.041671 lon=114.516638 alt=72m speed=0.0km/h dir=0 time=2026-12-12 05:12:11 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.0 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=23 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=24 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=24 alarm=0x00000000 status=0x00000002 lat=38.042229 lon=114.516611 alt=72m speed=36.1km/h dir=357 time=2026-12-12 05:12:26 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.1 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=24 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=25 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=25 alarm=0x00000000 status=0x00000002 lat=38.042262 lon=114.518328 alt=72m speed=37.9km/h dir=88 time=2026-12-12 05:12:41 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.2 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=25 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=26 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=26 alarm=0x00000000 status=0x00000002 lat=38.042331 lon=114.520388 alt=72m speed=39.0km/h dir=87 time=2026-12-12 05:12:56 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.4 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=26 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=27 body=38
+[2026-12-25 15:49:06] INFO  位置 seq=27 alarm=0x00000000 status=0x00000002 lat=38.066761 lon=114.572455 alt=67m speed=78.1km/h dir=107 time=2026-12-12 05:18:26 UTC
+[2026-12-25 15:49:06] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:06] INFO    里程附加项: 9.1 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=27 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0002 0x0002 Heartbeat seq=28 body=0
+[2026-12-25 15:49:06] INFO  收到终端心跳 seq=28
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=28 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=29 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=29 alarm=0x00000000 status=0x00000002 lat=38.042363 lon=114.521970 alt=71m speed=41.1km/h dir=88 time=2026-12-12 05:13:11 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.5 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=29 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=30 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=30 alarm=0x00000000 status=0x00000002 lat=38.042465 lon=114.524213 alt=71m speed=43.3km/h dir=86 time=2026-12-12 05:13:26 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.7 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=30 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=31 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=31 alarm=0x00000000 status=0x00000002 lat=38.042551 lon=114.526434 alt=71m speed=57.9km/h dir=87 time=2026-12-12 05:13:41 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 0.9 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=31 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=32 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=32 alarm=0x00000000 status=0x00000002 lat=38.042573 lon=114.526906 alt=71m speed=72.1km/h dir=86 time=2026-12-12 05:13:56 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 1.0 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=32 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=33 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=33 alarm=0x00000000 status=0x00000002 lat=38.050265 lon=114.526616 alt=72m speed=77.7km/h dir=358 time=2026-12-12 05:14:11 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 1.8 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=33 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=34 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=34 alarm=0x00000000 status=0x00000002 lat=38.057561 lon=114.526466 alt=72m speed=79.2km/h dir=359 time=2026-12-12 05:14:26 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 2.6 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=34 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=35 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=35 alarm=0x00000000 status=0x00000002 lat=38.061638 lon=114.526251 alt=76m speed=79.3km/h dir=357 time=2026-12-12 05:14:41 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 3.1 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=35 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=36 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=36 alarm=0x00000000 status=0x00000002 lat=38.066080 lon=114.526058 alt=75m speed=77.8km/h dir=358 time=2026-12-12 05:14:56 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 3.6 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=36 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=37 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=37 alarm=0x00000000 status=0x00000002 lat=38.068097 lon=114.525865 alt=75m speed=72.3km/h dir=355 time=2026-12-12 05:15:11 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 3.8 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=37 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=38 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=38 alarm=0x00000000 status=0x00000002 lat=38.069684 lon=114.525801 alt=74m speed=58.0km/h dir=358 time=2026-12-12 05:15:26 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 4.0 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=38 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=39 body=34
+[2026-12-25 15:49:06] INFO  位置 seq=39 alarm=0x00000000 status=0x00000002 lat=38.070500 lon=114.525801 alt=75m speed=50.2km/h dir=0 time=2026-12-12 05:15:41 UTC
+[2026-12-25 15:49:06] INFO    里程附加项: 4.1 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=39 body=5 平台通用应答
+[2026-12-25 15:49:06] INFO  RX 0x0200 0x0200 Position seq=40 body=38
+[2026-12-25 15:49:06] INFO  位置 seq=40 alarm=0x00000000 status=0x00000002 lat=38.075043 lon=114.576060 alt=71m speed=79.3km/h dir=33 time=2026-12-12 05:19:11 UTC
+[2026-12-25 15:49:06] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:06] INFO    里程附加项: 10.1 km
+[2026-12-25 15:49:06] INFO  TX 0x8001 PlatformAck seq=40 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=41 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=41 alarm=0x00000000 status=0x00000002 lat=38.071208 lon=114.525280 alt=75m speed=56.6km/h dir=329 time=2026-12-12 05:15:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 4.2 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=41 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=42 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=42 alarm=0x00000000 status=0x00000002 lat=38.073831 lon=114.525345 alt=74m speed=73.3km/h dir=1 time=2026-12-12 05:16:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 4.5 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=42 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=43 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=43 alarm=0x00000000 status=0x00000002 lat=38.077039 lon=114.525377 alt=73m speed=78.6km/h dir=0 time=2026-12-12 05:16:26 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 4.8 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=43 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=44 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=44 alarm=0x00000000 status=0x00000002 lat=38.075988 lon=114.532823 alt=72m speed=79.7km/h dir=100 time=2026-12-12 05:16:41 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 5.5 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=44 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=45 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=45 alarm=0x00000000 status=0x00000002 lat=38.074958 lon=114.540483 alt=71m speed=79.9km/h dir=99 time=2026-12-12 05:16:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 6.2 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=45 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=46 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=46 alarm=0x00000000 status=0x00000002 lat=38.074314 lon=114.546835 alt=70m speed=80.0km/h dir=97 time=2026-12-12 05:17:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 6.7 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=46 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=47 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=47 alarm=0x00000000 status=0x00000002 lat=38.073305 lon=114.551963 alt=70m speed=79.9km/h dir=104 time=2026-12-12 05:17:26 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 7.2 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=47 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=48 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=48 alarm=0x00000000 status=0x00000002 lat=38.071782 lon=114.556212 alt=71m speed=79.9km/h dir=114 time=2026-12-12 05:17:41 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 7.6 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=48 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=49 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=49 alarm=0x00000000 status=0x00000002 lat=38.069078 lon=114.564473 alt=71m speed=79.7km/h dir=112 time=2026-12-12 05:17:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 8.4 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=49 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=50 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=50 alarm=0x00000000 status=0x00000002 lat=38.067147 lon=114.570910 alt=67m speed=79.2km/h dir=110 time=2026-12-12 05:18:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 9.0 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=50 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=51 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=51 alarm=0x00000000 status=0x00000002 lat=38.066761 lon=114.572455 alt=67m speed=78.1km/h dir=107 time=2026-12-12 05:18:26 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 9.1 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=51 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=52 body=38
+[2026-12-25 15:49:07] INFO  位置 seq=52 alarm=0x00000000 status=0x00000002 lat=38.081545 lon=114.584793 alt=70m speed=80.0km/h dir=46 time=2026-12-12 05:19:41 UTC
+[2026-12-25 15:49:07] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:07] INFO    里程附加项: 11.2 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=52 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0002 0x0002 Heartbeat seq=53 body=0
+[2026-12-25 15:49:07] INFO  收到终端心跳 seq=53
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=53 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=54 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=54 alarm=0x00000000 status=0x00000002 lat=38.069765 lon=114.572970 alt=72m speed=77.3km/h dir=7 time=2026-12-12 05:18:41 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 9.5 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=54 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=55 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=55 alarm=0x00000000 status=0x00000002 lat=38.072147 lon=114.573592 alt=72m speed=77.1km/h dir=11 time=2026-12-12 05:18:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 9.7 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=55 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=56 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=56 alarm=0x00000000 status=0x00000002 lat=38.075043 lon=114.576060 alt=71m speed=79.3km/h dir=33 time=2026-12-12 05:19:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 10.1 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=56 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=57 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=57 alarm=0x00000000 status=0x00000002 lat=38.077339 lon=114.579171 alt=71m speed=79.8km/h dir=46 time=2026-12-12 05:19:26 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 10.5 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=57 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=58 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=58 alarm=0x00000000 status=0x00000002 lat=38.081545 lon=114.584793 alt=70m speed=80.0km/h dir=46 time=2026-12-12 05:19:41 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 11.2 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=58 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=59 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=59 alarm=0x00000000 status=0x00000002 lat=38.085644 lon=114.590780 alt=69m speed=80.0km/h dir=48 time=2026-12-12 05:19:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 11.9 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=59 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=60 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=60 alarm=0x00000000 status=0x00000002 lat=38.091137 lon=114.598312 alt=69m speed=80.0km/h dir=47 time=2026-12-12 05:20:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 12.8 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=60 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=61 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=61 alarm=0x00000000 status=0x00000002 lat=38.092725 lon=114.590630 alt=70m speed=80.0km/h dir=284 time=2026-12-12 05:20:26 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 13.4 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=61 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=62 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=62 alarm=0x00000000 status=0x00000002 lat=38.094613 lon=114.583892 alt=68m speed=80.0km/h dir=289 time=2026-12-12 05:20:41 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 14.1 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=62 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=63 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=63 alarm=0x00000000 status=0x00000002 lat=38.099891 lon=114.581746 alt=70m speed=80.0km/h dir=342 time=2026-12-12 05:20:56 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 14.7 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=63 body=5 平台通用应答
+[2026-12-25 15:49:07] INFO  RX 0x0200 0x0200 Position seq=64 body=34
+[2026-12-25 15:49:07] INFO  位置 seq=64 alarm=0x00000000 status=0x00000002 lat=38.114783 lon=114.582733 alt=66m speed=80.0km/h dir=2 time=2026-12-12 05:21:11 UTC
+[2026-12-25 15:49:07] INFO    里程附加项: 16.3 km
+[2026-12-25 15:49:07] INFO  TX 0x8001 PlatformAck seq=64 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=65 body=38
+[2026-12-25 15:49:08] INFO  位置 seq=65 alarm=0x00000000 status=0x00000002 lat=38.092725 lon=114.590630 alt=70m speed=80.0km/h dir=284 time=2026-12-12 05:20:26 UTC
+[2026-12-25 15:49:08] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:08] INFO    里程附加项: 13.4 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=65 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=66 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=66 alarm=0x00000000 status=0x00000002 lat=38.124053 lon=114.584021 alt=70m speed=79.9km/h dir=6 time=2026-12-12 05:21:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 17.4 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=66 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=67 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=67 alarm=0x00000000 status=0x00000002 lat=38.128366 lon=114.584278 alt=70m speed=79.7km/h dir=2 time=2026-12-12 05:21:41 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 17.9 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=67 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=68 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=68 alarm=0x00000000 status=0x00000002 lat=38.128462 lon=114.587572 alt=71m speed=78.9km/h dir=87 time=2026-12-12 05:21:56 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 18.2 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=68 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=69 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=69 alarm=0x00000000 status=0x00000002 lat=38.128334 lon=114.591456 alt=70m speed=75.7km/h dir=92 time=2026-12-12 05:22:11 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 18.5 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=69 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=70 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=70 alarm=0x00000000 status=0x00000002 lat=38.128419 lon=114.594471 alt=70m speed=70.6km/h dir=87 time=2026-12-12 05:22:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 18.8 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=70 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=71 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=71 alarm=0x00000000 status=0x00000002 lat=38.128419 lon=114.597228 alt=68m speed=73.6km/h dir=89 time=2026-12-12 05:22:41 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 19.0 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=71 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=72 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=72 alarm=0x00000000 status=0x00000002 lat=38.126724 lon=114.599642 alt=68m speed=77.9km/h dir=131 time=2026-12-12 05:22:56 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 19.3 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=72 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=73 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=73 alarm=0x00000000 status=0x00000002 lat=38.123978 lon=114.603204 alt=68m speed=79.6km/h dir=134 time=2026-12-12 05:23:11 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 19.7 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=73 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=74 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=74 alarm=0x00000000 status=0x00000002 lat=38.123076 lon=114.609512 alt=67m speed=80.0km/h dir=100 time=2026-12-12 05:23:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 20.3 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=74 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=75 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=75 alarm=0x00000000 status=0x00000002 lat=38.123076 lon=114.619812 alt=66m speed=80.0km/h dir=89 time=2026-12-12 05:23:41 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 21.2 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=75 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=76 body=38
+[2026-12-25 15:49:08] INFO  位置 seq=76 alarm=0x00000000 status=0x00000002 lat=38.099891 lon=114.581746 alt=70m speed=80.0km/h dir=342 time=2026-12-12 05:20:56 UTC
+[2026-12-25 15:49:08] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:08] INFO    里程附加项: 14.7 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=76 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0002 0x0002 Heartbeat seq=77 body=0
+[2026-12-25 15:49:08] INFO  收到终端心跳 seq=77
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=77 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=78 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=78 alarm=0x00000000 status=0x00000002 lat=38.123034 lon=114.630241 alt=66m speed=80.0km/h dir=90 time=2026-12-12 05:23:56 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 22.1 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=78 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=79 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=79 alarm=0x00000000 status=0x00000002 lat=38.122948 lon=114.638180 alt=65m speed=80.0km/h dir=90 time=2026-12-12 05:24:11 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 22.8 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=79 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=80 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=80 alarm=0x00000000 status=0x00000002 lat=38.122948 lon=114.649853 alt=65m speed=80.0km/h dir=89 time=2026-12-12 05:24:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 23.8 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=80 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=81 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=81 alarm=0x00000000 status=0x00000002 lat=38.122798 lon=114.656955 alt=64m speed=79.9km/h dir=91 time=2026-12-12 05:24:41 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 24.4 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=81 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=82 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=82 alarm=0x00000000 status=0x00000002 lat=38.122883 lon=114.659208 alt=64m speed=78.9km/h dir=87 time=2026-12-12 05:24:56 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 24.6 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=82 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=83 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=83 alarm=0x00000000 status=0x00000002 lat=38.120630 lon=114.659208 alt=64m speed=70.8km/h dir=180 time=2026-12-12 05:25:11 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 24.9 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=83 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=84 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=84 alarm=0x00000000 status=0x00000002 lat=38.119182 lon=114.658962 alt=64m speed=48.7km/h dir=187 time=2026-12-12 05:25:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 25.0 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=84 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=85 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=85 alarm=0x00000000 status=0x00000002 lat=38.119708 lon=114.662545 alt=64m speed=44.1km/h dir=79 time=2026-12-12 05:25:41 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 25.4 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=85 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=86 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=86 alarm=0x00000000 status=0x00000002 lat=38.119670 lon=114.664310 alt=64m speed=37.1km/h dir=91 time=2026-12-12 05:25:56 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 25.5 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=86 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=87 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=87 alarm=0x00000000 status=0x00000002 lat=38.119670 lon=114.665399 alt=64m speed=32.7km/h dir=89 time=2026-12-12 05:26:11 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 25.6 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=87 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=88 body=34
+[2026-12-25 15:49:08] INFO  位置 seq=88 alarm=0x00000000 status=0x00000002 lat=38.120609 lon=114.665447 alt=64m speed=30.6km/h dir=2 time=2026-12-12 05:26:26 UTC
+[2026-12-25 15:49:08] INFO    里程附加项: 25.7 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=88 body=5 平台通用应答
+[2026-12-25 15:49:08] INFO  RX 0x0200 0x0200 Position seq=89 body=38
+[2026-12-25 15:49:08] INFO  位置 seq=89 alarm=0x00000000 status=0x00000002 lat=38.128366 lon=114.584278 alt=70m speed=79.7km/h dir=2 time=2026-12-12 05:21:41 UTC
+[2026-12-25 15:49:08] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:08] INFO    里程附加项: 17.9 km
+[2026-12-25 15:49:08] INFO  TX 0x8001 PlatformAck seq=89 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=90 body=34
+[2026-12-25 15:49:09] INFO  位置 seq=90 alarm=0x00000000 status=0x00000002 lat=38.122674 lon=114.665458 alt=64m speed=30.9km/h dir=0 time=2026-12-12 05:26:41 UTC
+[2026-12-25 15:49:09] INFO    里程附加项: 25.9 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=90 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=91 body=34
+[2026-12-25 15:49:09] INFO  位置 seq=91 alarm=0x00000000 status=0x00000002 lat=38.122781 lon=114.666359 alt=64m speed=29.2km/h dir=81 time=2026-12-12 05:26:56 UTC
+[2026-12-25 15:49:09] INFO    里程附加项: 26.0 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=91 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=92 body=34
+[2026-12-25 15:49:09] INFO  位置 seq=92 alarm=0x00000000 status=0x00000002 lat=38.122857 lon=114.667722 alt=64m speed=30.2km/h dir=85 time=2026-12-12 05:27:11 UTC
+[2026-12-25 15:49:09] INFO    里程附加项: 26.1 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=92 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=93 body=34
+[2026-12-25 15:49:09] INFO  位置 seq=93 alarm=0x00000000 status=0x00000002 lat=38.124294 lon=114.667690 alt=64m speed=31.9km/h dir=358 time=2026-12-12 05:27:26 UTC
+[2026-12-25 15:49:09] INFO    里程附加项: 26.3 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=93 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=94 body=38
+[2026-12-25 15:49:09] INFO  位置 seq=94 alarm=0x00000000 status=0x00000002 lat=38.128334 lon=114.591456 alt=70m speed=75.7km/h dir=92 time=2026-12-12 05:22:11 UTC
+[2026-12-25 15:49:09] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:09] INFO    里程附加项: 18.5 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=94 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0002 0x0002 Heartbeat seq=95 body=0
+[2026-12-25 15:49:09] INFO  收到终端心跳 seq=95
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=95 body=5 平台通用应答
+[2026-12-25 15:49:09] INFO  RX 0x0200 0x0200 Position seq=96 body=38
+[2026-12-25 15:49:09] INFO  位置 seq=96 alarm=0x00000000 status=0x00000002 lat=38.126724 lon=114.599642 alt=68m speed=77.9km/h dir=131 time=2026-12-12 05:22:56 UTC
+[2026-12-25 15:49:09] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:09] INFO    里程附加项: 19.3 km
+[2026-12-25 15:49:09] INFO  TX 0x8001 PlatformAck seq=96 body=5 平台通用应答
+[2026-12-25 15:49:10] INFO  RX 0x0200 0x0200 Position seq=97 body=38
+[2026-12-25 15:49:10] INFO  位置 seq=97 alarm=0x00000000 status=0x00000002 lat=38.123076 lon=114.609512 alt=67m speed=80.0km/h dir=100 time=2026-12-12 05:23:26 UTC
+[2026-12-25 15:49:10] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:10] INFO    里程附加项: 20.3 km
+[2026-12-25 15:49:10] INFO  TX 0x8001 PlatformAck seq=97 body=5 平台通用应答
+[2026-12-25 15:49:10] INFO  RX 0x0002 0x0002 Heartbeat seq=98 body=0
+[2026-12-25 15:49:10] INFO  收到终端心跳 seq=98
+[2026-12-25 15:49:10] INFO  TX 0x8001 PlatformAck seq=98 body=5 平台通用应答
+[2026-12-25 15:49:10] INFO  RX 0x0200 0x0200 Position seq=99 body=38
+[2026-12-25 15:49:10] INFO  位置 seq=99 alarm=0x00000000 status=0x00000002 lat=38.122948 lon=114.638180 alt=65m speed=80.0km/h dir=90 time=2026-12-12 05:24:11 UTC
+[2026-12-25 15:49:10] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:10] INFO    里程附加项: 22.8 km
+[2026-12-25 15:49:10] INFO  TX 0x8001 PlatformAck seq=99 body=5 平台通用应答
+[2026-12-25 15:49:11] INFO  RX 0x0200 0x0200 Position seq=100 body=38
+[2026-12-25 15:49:11] INFO  位置 seq=100 alarm=0x00000000 status=0x00000002 lat=38.122798 lon=114.656955 alt=64m speed=79.9km/h dir=91 time=2026-12-12 05:24:41 UTC
+[2026-12-25 15:49:11] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:11] INFO    里程附加项: 24.4 km
+[2026-12-25 15:49:11] INFO  TX 0x8001 PlatformAck seq=100 body=5 平台通用应答
+[2026-12-25 15:49:11] INFO  RX 0x0002 0x0002 Heartbeat seq=101 body=0
+[2026-12-25 15:49:11] INFO  收到终端心跳 seq=101
+[2026-12-25 15:49:11] INFO  TX 0x8001 PlatformAck seq=101 body=5 平台通用应答
+[2026-12-25 15:49:11] INFO  RX 0x0200 0x0200 Position seq=102 body=38
+[2026-12-25 15:49:11] INFO  位置 seq=102 alarm=0x00000000 status=0x00000002 lat=38.119182 lon=114.658962 alt=64m speed=48.7km/h dir=187 time=2026-12-12 05:25:26 UTC
+[2026-12-25 15:49:11] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:11] INFO    里程附加项: 25.0 km
+[2026-12-25 15:49:11] INFO  TX 0x8001 PlatformAck seq=102 body=5 平台通用应答
+[2026-12-25 15:49:12] INFO  RX 0x0200 0x0200 Position seq=103 body=38
+[2026-12-25 15:49:12] INFO  位置 seq=103 alarm=0x00000000 status=0x00000002 lat=38.119670 lon=114.664310 alt=64m speed=37.1km/h dir=91 time=2026-12-12 05:25:56 UTC
+[2026-12-25 15:49:12] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:12] INFO    里程附加项: 25.5 km
+[2026-12-25 15:49:12] INFO  TX 0x8001 PlatformAck seq=103 body=5 平台通用应答
+[2026-12-25 15:49:12] INFO  RX 0x0002 0x0002 Heartbeat seq=104 body=0
+[2026-12-25 15:49:12] INFO  收到终端心跳 seq=104
+[2026-12-25 15:49:12] INFO  TX 0x8001 PlatformAck seq=104 body=5 平台通用应答
+[2026-12-25 15:49:12] INFO  RX 0x0200 0x0200 Position seq=105 body=38
+[2026-12-25 15:49:12] INFO  位置 seq=105 alarm=0x00000000 status=0x00000002 lat=38.122674 lon=114.665458 alt=64m speed=30.9km/h dir=0 time=2026-12-12 05:26:41 UTC
+[2026-12-25 15:49:12] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:12] INFO    里程附加项: 25.9 km
+[2026-12-25 15:49:12] INFO  TX 0x8001 PlatformAck seq=105 body=5 平台通用应答
+[2026-12-25 15:49:13] INFO  RX 0x0200 0x0200 Position seq=106 body=38
+[2026-12-25 15:49:13] INFO  位置 seq=106 alarm=0x00000000 status=0x00000002 lat=38.122857 lon=114.667722 alt=64m speed=30.2km/h dir=85 time=2026-12-12 05:27:11 UTC
+[2026-12-25 15:49:13] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:13] INFO    里程附加项: 26.1 km
+[2026-12-25 15:49:13] INFO  TX 0x8001 PlatformAck seq=106 body=5 平台通用应答
+[2026-12-25 15:49:13] INFO  RX 0x0002 0x0002 Heartbeat seq=107 body=0
+[2026-12-25 15:49:13] INFO  收到终端心跳 seq=107
+[2026-12-25 15:49:13] INFO  TX 0x8001 PlatformAck seq=107 body=5 平台通用应答
+[2026-12-25 15:49:13] INFO  RX 0x0200 0x0200 Position seq=108 body=38
+[2026-12-25 15:49:13] INFO  位置 seq=108 alarm=0x00000000 status=0x00000002 lat=38.041671 lon=114.516638 alt=72m speed=0.0km/h dir=0 time=2026-12-12 05:12:11 UTC
+[2026-12-25 15:49:13] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:13] INFO    里程附加项: 0.0 km
+[2026-12-25 15:49:13] INFO  TX 0x8001 PlatformAck seq=108 body=5 平台通用应答
+[2026-12-25 15:49:14] INFO  RX 0x0200 0x0200 Position seq=109 body=38
+[2026-12-25 15:49:14] INFO  位置 seq=109 alarm=0x00000000 status=0x00000002 lat=38.042331 lon=114.520388 alt=72m speed=39.0km/h dir=87 time=2026-12-12 05:12:56 UTC
+[2026-12-25 15:49:14] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:14] INFO    里程附加项: 0.4 km
+[2026-12-25 15:49:14] INFO  TX 0x8001 PlatformAck seq=109 body=5 平台通用应答
+[2026-12-25 15:49:14] INFO  RX 0x0002 0x0002 Heartbeat seq=110 body=0
+[2026-12-25 15:49:14] INFO  收到终端心跳 seq=110
+[2026-12-25 15:49:14] INFO  TX 0x8001 PlatformAck seq=110 body=5 平台通用应答
+[2026-12-25 15:49:14] INFO  RX 0x0200 0x0200 Position seq=111 body=38
+[2026-12-25 15:49:14] INFO  位置 seq=111 alarm=0x00000000 status=0x00000002 lat=38.042465 lon=114.524213 alt=71m speed=43.3km/h dir=86 time=2026-12-12 05:13:26 UTC
+[2026-12-25 15:49:14] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:14] INFO    里程附加项: 0.7 km
+[2026-12-25 15:49:14] INFO  TX 0x8001 PlatformAck seq=111 body=5 平台通用应答
+[2026-12-25 15:49:15] INFO  RX 0x0200 0x0200 Position seq=112 body=38
+[2026-12-25 15:49:15] INFO  位置 seq=112 alarm=0x00000000 status=0x00000002 lat=38.050265 lon=114.526616 alt=72m speed=77.7km/h dir=358 time=2026-12-12 05:14:11 UTC
+[2026-12-25 15:49:15] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:15] INFO    里程附加项: 1.8 km
+[2026-12-25 15:49:15] INFO  TX 0x8001 PlatformAck seq=112 body=5 平台通用应答
+[2026-12-25 15:49:15] INFO  RX 0x0002 0x0002 Heartbeat seq=113 body=0
+[2026-12-25 15:49:15] INFO  收到终端心跳 seq=113
+[2026-12-25 15:49:15] INFO  TX 0x8001 PlatformAck seq=113 body=5 平台通用应答
+[2026-12-25 15:49:16] INFO  RX 0x0200 0x0200 Position seq=114 body=38
+[2026-12-25 15:49:16] INFO  位置 seq=114 alarm=0x00000000 status=0x00000002 lat=38.061638 lon=114.526251 alt=76m speed=79.3km/h dir=357 time=2026-12-12 05:14:41 UTC
+[2026-12-25 15:49:16] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:16] INFO    里程附加项: 3.1 km
+[2026-12-25 15:49:16] INFO  TX 0x8001 PlatformAck seq=114 body=5 平台通用应答
+[2026-12-25 15:49:16] INFO  RX 0x0200 0x0200 Position seq=115 body=38
+[2026-12-25 15:49:16] INFO  位置 seq=115 alarm=0x00000000 status=0x00000002 lat=38.069684 lon=114.525801 alt=74m speed=58.0km/h dir=358 time=2026-12-12 05:15:26 UTC
+[2026-12-25 15:49:16] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:16] INFO    里程附加项: 4.0 km
+[2026-12-25 15:49:16] INFO  TX 0x8001 PlatformAck seq=115 body=5 平台通用应答
+[2026-12-25 15:49:16] INFO  RX 0x0002 0x0002 Heartbeat seq=116 body=0
+[2026-12-25 15:49:16] INFO  收到终端心跳 seq=116
+[2026-12-25 15:49:16] INFO  TX 0x8001 PlatformAck seq=116 body=5 平台通用应答
+[2026-12-25 15:49:17] INFO  RX 0x0200 0x0200 Position seq=117 body=38
+[2026-12-25 15:49:17] INFO  位置 seq=117 alarm=0x00000000 status=0x00000002 lat=38.071208 lon=114.525280 alt=75m speed=56.6km/h dir=329 time=2026-12-12 05:15:56 UTC
+[2026-12-25 15:49:17] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:17] INFO    里程附加项: 4.2 km
+[2026-12-25 15:49:17] INFO  TX 0x8001 PlatformAck seq=117 body=5 平台通用应答
+[2026-12-25 15:49:17] WARN  收到无法解析的帧 (64 字节)
+[2026-12-25 15:49:17] INFO  RX 0x0002 0x0002 Heartbeat seq=119 body=0
+[2026-12-25 15:49:17] INFO  收到终端心跳 seq=119
+[2026-12-25 15:49:17] INFO  TX 0x8001 PlatformAck seq=118 body=5 平台通用应答
+[2026-12-25 15:49:17] INFO  RX 0x0200 0x0200 Position seq=120 body=38
+[2026-12-25 15:49:17] INFO  位置 seq=120 alarm=0x00000000 status=0x00000002 lat=38.074314 lon=114.546835 alt=70m speed=80.0km/h dir=97 time=2026-12-12 05:17:11 UTC
+[2026-12-25 15:49:17] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:17] INFO    里程附加项: 6.7 km
+[2026-12-25 15:49:17] INFO  TX 0x8001 PlatformAck seq=119 body=5 平台通用应答
+[2026-12-25 15:49:18] INFO  RX 0x0200 0x0200 Position seq=121 body=38
+[2026-12-25 15:49:18] INFO  位置 seq=121 alarm=0x00000000 status=0x00000002 lat=38.069078 lon=114.564473 alt=71m speed=79.7km/h dir=112 time=2026-12-12 05:17:56 UTC
+[2026-12-25 15:49:18] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:18] INFO    里程附加项: 8.4 km
+[2026-12-25 15:49:18] INFO  TX 0x8001 PlatformAck seq=120 body=5 平台通用应答
+[2026-12-25 15:49:18] INFO  RX 0x0002 0x0002 Heartbeat seq=122 body=0
+[2026-12-25 15:49:18] INFO  收到终端心跳 seq=122
+[2026-12-25 15:49:18] INFO  TX 0x8001 PlatformAck seq=121 body=5 平台通用应答
+[2026-12-25 15:49:18] INFO  RX 0x0200 0x0200 Position seq=123 body=38
+[2026-12-25 15:49:18] INFO  位置 seq=123 alarm=0x00000000 status=0x00000002 lat=38.066761 lon=114.572455 alt=67m speed=78.1km/h dir=107 time=2026-12-12 05:18:26 UTC
+[2026-12-25 15:49:18] INFO    温度附加项: 5.00 C
+[2026-12-25 15:49:18] INFO    里程附加项: 9.1 km
+[2026-12-25 15:49:18] INFO  TX 0x8001 PlatformAck seq=122 body=5 平台通用应答
